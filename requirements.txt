@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+python-dotenv
+requests
+python-jose
+pydantic
+supabase==2.4.0
