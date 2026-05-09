@@ -5,3 +5,4 @@ requests
 python-jose
 pydantic
 supabase==2.4.0
+httpx==0.25.2
